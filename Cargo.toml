@@ -1,0 +1,16 @@
+[package]
+name = "cliclack-file-autocompletion"
+version = "0.1.0"
+edition = "2024"
+description = "File path autocompletion for cliclack prompts"
+license = "MIT"
+repository = "https://github.com/ezraclintoc/cliclack-file-autocompletion"
+documentation = "https://docs.rs/cliclack-file-autocompletion"
+readme = "README.md"
+keywords = ["cli", "autocomplete", "cliclack", "filesystem", "prompt"]
+categories = ["command-line-interface", "filesystem"]
+
+[dependencies]
+cliclack = "0.5.4"
+shellexpand = "3"
+path-clean = "1"
